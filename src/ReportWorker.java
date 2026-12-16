@@ -1,4 +1,4 @@
-public class ReportWorker extends Thread {
+class ReportWorker extends Thread {
     private HospitalSystem system;
     public ReportWorker(HospitalSystem s){ this.system=s; }
     @Override public void run(){
