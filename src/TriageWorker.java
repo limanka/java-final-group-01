@@ -16,7 +16,7 @@ public class TriageWorker extends Thread {
 }
 
 // RoomAllocationWorker.java
-public class RoomAllocationWorker extends Thread {
+class RoomAllocationWorker extends Thread {
     private HospitalSystem system; private Patient patient;
     public RoomAllocationWorker(HospitalSystem s, Patient p){ this.system=s; this.patient=p; }
     @Override public void run(){
@@ -33,7 +33,7 @@ public class RoomAllocationWorker extends Thread {
 }
 
 // DiagnosticWorker.java
-public class DiagnosticWorker extends Thread {
+class DiagnosticWorker extends Thread {
     private HospitalSystem system;
     public DiagnosticWorker(HospitalSystem s){ this.system=s; }
     @Override public void run(){
@@ -56,7 +56,7 @@ public class DiagnosticWorker extends Thread {
 }
 
 // ReportWorker.java
-public class ReportWorker extends Thread {
+class ReportWorker extends Thread {
     private HospitalSystem system;
     public ReportWorker(HospitalSystem s){ this.system=s; }
     @Override public void run(){
