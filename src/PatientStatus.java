@@ -1,1 +1,3 @@
-
+public enum PatientStatus {
+    WAITING, ASSESSED, IN_TREATMENT, TRANSFERRED, DISCHARGED, REJECTED
+}
