@@ -78,9 +78,3 @@ public class HospitalGUI extends JFrame implements ActionListener {
     }
 }
 
-// Main.java
-public class Main {
-    public static void main(String[] args){
-        SwingUtilities.invokeLater(() -> new HospitalGUI());
-    }
-}
